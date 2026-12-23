@@ -619,6 +619,9 @@ h3 {
   cursor: pointer;
 }
 
+a.vbtn { text-decoration: none; display: inline-block; line-height: normal; }
+.vbtn .dl-short { display: none; }
+@media (max-width: 480px) { .vbtn .dl-long { display: none; } .vbtn .dl-short { display: inline; } }
 .vbtn:hover { background: var(--accent-soft); }
 .vbtn:disabled { opacity: 0.35; cursor: default; }
 .vbtn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
@@ -1078,6 +1081,7 @@ footer .disclaimer { margin-left: auto; color: var(--muted); }
           <button type="button" class="vbtn" id="prevBtn" aria-label="Previous slide">←</button>
           <span class="count" aria-live="polite"><span id="slideNum">1</span> / 35</span>
           <button type="button" class="vbtn" id="nextBtn" aria-label="Next slide">→</button>
+          <a class="vbtn" href="assets/INFINITT_Healthcare_Shareholder_Presentation.pdf" download aria-label="Download PDF"><span class="dl-long">Download PDF</span><span class="dl-short" aria-hidden="true">↓ PDF</span></a>
           <button type="button" class="vbtn" id="fsBtn" hidden>Full screen</button>
         </div>
       </div>
@@ -1202,9 +1206,9 @@ footer .disclaimer { margin-left: auto; color: var(--muted); }
         </tr>
         <tr>
           <td><div class="t">INFINITT Healthcare shareholder presentation</div></td>
-          <td class="k">Slides</td>
-          <td class="k">–</td>
-          <td><a class="btn" href="#campaign">Read online</a></td>
+          <td class="k">PDF</td>
+          <td class="k">1.2 MB</td>
+          <td><a class="btn" href="assets/INFINITT_Healthcare_Shareholder_Presentation.pdf" download>Download</a></td>
         </tr>
       </tbody>
     </table>
